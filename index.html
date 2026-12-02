@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Game Launcher</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #222;
+      font-family: Arial, sans-serif;
+    }
+    .launch-button {
+      display: inline-block;
+      padding: 20px 60px;
+      border-radius: 12px;
+      background: linear-gradient(45deg, #00c6ff, #0072ff);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      color: #fff;
+      font-size: 20px;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .launch-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    }
+    .launch-button:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <a class="launch-button" href="https://pizzaedition.com" target="_blank" rel="noopener noreferrer">
+    Launch Your Game
+  </a>
+</body>
+</html>
